@@ -1,19 +1,19 @@
 {
-    "version": "1.39.0",
+    "version": "1.39.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kupecloud/kupe-cli/releases/download/v1.39.0/kupe_1.39.0_windows_amd64.zip",
+            "url": "https://github.com/kupecloud/kupe-cli/releases/download/v1.39.1/kupe_1.39.1_windows_amd64.zip",
             "bin": [
                 "kupe.exe"
             ],
-            "hash": "95f20be45adba2575a4ec5c1c482d3fcebb4219ed1f12ff952172b3ba6b0cf45"
+            "hash": "4adf7129ca5723935f1bc681a99ee73479a2fbb1724116c7264ac35d58db3762"
         },
         "arm64": {
-            "url": "https://github.com/kupecloud/kupe-cli/releases/download/v1.39.0/kupe_1.39.0_windows_arm64.zip",
+            "url": "https://github.com/kupecloud/kupe-cli/releases/download/v1.39.1/kupe_1.39.1_windows_arm64.zip",
             "bin": [
                 "kupe.exe"
             ],
-            "hash": "ed83c4f73303a87d27eaf28c69a1ee740f9b370cb7fbe2b3164c3ef8180d35cf"
+            "hash": "5d1ddc1357a4df57c99f266b879e12180dde60c56d80a6559c41858796444523"
         }
     },
     "homepage": "https://kupe.cloud",
